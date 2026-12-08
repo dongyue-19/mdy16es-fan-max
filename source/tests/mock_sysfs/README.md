@@ -1,0 +1,1 @@
+The test harness creates isolated online, tx_uuid, wls_tx_speed, runtime, and clock files under tests/.runtime for each case. Its command shims can change the online flag, UUID, or speed at the final pre-write read, simulate a failed pre-write speed read, and fail runtime-directory creation for uninstall. No real sysfs path is passed to the worker during tests.
